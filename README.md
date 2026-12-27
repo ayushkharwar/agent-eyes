@@ -1,59 +1,23 @@
-<p align="center">
-  <img src="assets/banner.svg" alt="agent-eyes banner" width="820">
+<p>
+  <img src="assets/banner.svg" alt="agent-eyes converts a public post URL to JSON" width="880">
 </p>
 
-<p align="center">
-  <b>Zero-key, zero-login social post extraction for AI agents.</b><br>
-  One Python file, 7 platforms, normalized JSON out. No accounts, no cookies, no paid APIs.
-</p>
-
-<p align="center">
-  <img alt="license" src="https://img.shields.io/badge/license-MIT-3fb950?style=flat-square">
-  <img alt="python" src="https://img.shields.io/badge/python-3.10%2B-3776ab?style=flat-square">
-  <img alt="platforms" src="https://img.shields.io/badge/platforms-7-2ea043?style=flat-square">
-  <img alt="api keys" src="https://img.shields.io/badge/API%20keys-0-2ea043?style=flat-square">
-  <img alt="logins" src="https://img.shields.io/badge/logins-0-2ea043?style=flat-square">
-</p>
-
-## What this is
-
-`extract.py` turns any public post URL into one JSON schema: author, text, timestamp, metrics, media. Every platform walks a **fallback ladder of public endpoints** until one answers, and the output records which rung won in `source_method`. Fields that could not be fetched stay `null`. Nothing is invented.
-
-```
-post URL ──► platform detector ──► fallback ladder ──► normalized JSON
-                                     │
-   X          fxtwitter ─► vxtwitter ─► syndication ─► oembed
-   Reddit     arctic-shift ─► old.reddit HTML ─► Wayback
-   TikTok     tikwm
-   Bluesky    public XRPC
-   Threads    embed ─► Jina Reader
-   Instagram  embed/captioned ─► headless Chrome --dump-dom
-   YouTube    watch-page HTML
-```
-
-## Platform support
-
-| Platform | Ladder (first hit wins) | Login | Returns |
-|---|---|---|---|
-| X / Twitter | fxtwitter, vxtwitter, syndication, oembed | **no** | text, author + followers, likes, replies, retweets, views, media URLs |
-| Reddit | arctic-shift API, old.reddit HTML, Wayback; resolves `/r/x/s/` share links | **no** | title, body, author, score, comment count, image |
-| TikTok | tikwm | **no** | caption, author, plays, likes, comments, watermark-free mp4 |
-| Bluesky | public API (`public.api.bsky.app`) | **no** | text, author, likes, reposts, replies |
-| Threads | embed, Jina Reader fallback | **no** | caption, likes, comments, views |
-| Instagram | embed/captioned, headless Chrome fallback | **no** | caption, author, image + video URLs, comment count |
-| YouTube | watch-page HTML | **no** | title, channel, views, description, date, thumbnail |
-
-**Status, re-checked 2026-12-27.** X and YouTube returned `ok: true`. Reddit's upstream (arctic-shift) was answering `Technical difficulties` and old.reddit answered 403 from the test network that hour, so the Reddit rung is the flakiest of the seven. The full 7/7 sweep was green on 2026-09-01.
+[`extract.py`](extract.py) gives AI agents one JSON format for public posts across **seven platforms**. One Python file, no API keys, accounts, cookies, or paid APIs.
 
 ## Quickstart
+
+Copy `extract.py` and run it with **Python 3.10+** and **`curl`** on your `PATH`.
 
 ```bash
 python3 extract.py https://x.com/trending_repos/status/2137156988572197079 --pretty
 ```
 
-Needs Python 3.10+ and `curl` on PATH. Instagram's last rung wants a local Chrome/Chromium: it checks `CHROME_BIN`, then a Playwright browser cache, then `chromium` / `google-chrome` on PATH.
+Run `python3 extract.py <url> --pretty` to get the author, text, timestamp, metrics, and media.
 
-### Output (real run, 2026-12-27)
+Check `ok` first. On success, `source_method` names the source that answered. Missing values stay `null` and empty media lists stay `[]`.
+
+<details>
+<summary>Example JSON from X (2026-12-27, post text shortened)</summary>
 
 ```json
 {
@@ -74,45 +38,69 @@ Needs Python 3.10+ and `curl` on PATH. Instagram's last rung wants a local Chrom
 }
 ```
 
-## Harvest a whole X timeline (still no auth)
+</details>
+
+## Platform support
+
+Sources are tried from left to right until one succeeds. No platform requires a login.
+
+| Platform | Sources in order and available fields |
+| --- | --- |
+| X / Twitter | **fxtwitter → vxtwitter → syndication → oembed**<br>Text, author, followers, likes, replies, retweets, views, media URLs |
+| Reddit | **arctic-shift API → old.reddit HTML → Wayback**<br>Title, body, author, score, comment count, image. Resolves `/r/x/s/` share links. |
+| TikTok | **tikwm**<br>Caption, author, plays, likes, comments, watermark-free MP4 |
+| Bluesky | **Public XRPC API** (`public.api.bsky.app`)<br>Text, author, likes, reposts, replies |
+| Threads | **Embed → Jina Reader**<br>Caption, likes, comments, views |
+| Instagram | **embed/captioned → headless Chrome**<br>Caption, author, image and video URLs, comment count |
+| YouTube | **Watch-page HTML**<br>Title, channel, views, description, date, thumbnail |
+
+**Instagram fallback** uses local Chrome or Chromium with `--dump-dom`. It checks `CHROME_BIN`, then the Playwright browser cache, then `PATH` (`google-chrome`, `chromium`, `chromium-browser`, `chrome`, in that order).
+
+### Status
+
+- **2026-12-27** · X and YouTube returned `ok: true`. Reddit’s arctic-shift upstream was down (`Technical difficulties`). old.reddit returned HTTP 403 from the test network during the same check.
+- **2026-09-01** · All seven platforms (7/7) returned `ok: true`.
+
+## X timelines and threads
+
+[`harvest_x_timeline.py`](harvest_x_timeline.py) works without login. Run `timeline` first to populate `tweets.json` in the current directory. The 25-page example covered roughly two months for this account.
 
 ```bash
-python3 harvest_x_timeline.py trending_repos timeline 25   # ~2 months back, cached to tweets.json
+python3 harvest_x_timeline.py trending_repos timeline 25
 python3 harvest_x_timeline.py trending_repos search agent
 python3 harvest_x_timeline.py trending_repos thread 2137156988572197079
 ```
 
-Timeline HTML comes from a static mirror cluster (`teapawt.org`, `xitter.gq`, `nitter.gq`, same bytes), per-tweet JSON comes from the fxtwitter API. Cache is `tweets.json` in the current directory, so run each job from its own folder. The mirror's `/handle/search` endpoint is 403, do not bother.
+**Use a separate directory per job.** `search` reads the entire cache, even when you pass a handle. The mirror’s `/handle/search` endpoint returned HTTP 403.
 
-## What it does NOT do
+The static mirrors (`teapawt.org`, `xitter.gq`, `nitter.gq`) serve identical timeline HTML. The fxtwitter API supplies individual posts as JSON.
 
-- X reply content and broadcasts: paid API or nothing
-- Facebook, LinkedIn: no free path exists
-- Instagram: comment count only, no comment text
-- Login-gated platforms (Xiaohongshu, Bilibili, V2EX, Xueqiu, BOSS): out of scope by design. That is the trade: no account, no ban risk
+## Limits
+
+- X reply text and broadcasts require paid API access.
+- Instagram returns a comment count only. Comment text is unavailable.
+- Facebook and LinkedIn have no supported free extraction path here.
+- Login-gated sources such as Xiaohongshu, Bilibili, V2EX, Xueqiu, and BOSS are out of scope.
 
 ## Compared with Agent-Reach
 
-[Agent-Reach](https://github.com/Panniantong/Agent-Reach) (126,005 stars, Dec 2026) covers more, in the same way a heavier tool does. The difference is what it rides on.
+[Agent-Reach](https://github.com/Panniantong/Agent-Reach) (126,005 stars as of December 2026) covers more platforms, including Bilibili and Xiaohongshu. agent-eyes focuses on public posts without a logged-in account.
 
-| | **agent-eyes** | Agent-Reach |
-|---|---|---|
-| Install | copy one file | uv zip + node + opencli browser extension + CloakBrowser Chromium download |
-| API keys | none | none for most channels; Groq / OpenAI key for speech to text |
-| Account login | never | required for X, Reddit, XHS, IG, FB; cookies are copied into its own browser |
-| X / Twitter | 4-rung public ladder | marked `experimental`; all 4 X actions shipped unverified in v1.6.3 (test login had expired) |
-| Reddit | arctic-shift public API | login for search and subreddit |
-| Chinese platforms | none | Bilibili, Xiaohongshu, V2EX, Xueqiu, BOSS Zhipin, Xiaoyuzhou |
-| Ban risk | none, no account used | account risk is real: Xiaohongshu ban warning logged after 2 days of use (issue #498) |
+<details>
+<summary>Compare setup, account requirements, and coverage</summary>
 
-Short version: if you want Bilibili or Xiaohongshu, use Agent-Reach. If you want X, Reddit, YouTube and friends without handing over a logged-in account, this is the lighter path.
+| | agent-eyes | Agent-Reach |
+| --- | --- | --- |
+| Install | Copy one file | uv zip, Node, opencli browser extension, CloakBrowser Chromium download |
+| API keys | None | None for most channels. Speech to text needs a Groq or OpenAI key. |
+| Login | None | X, Reddit, XHS, Instagram, Facebook. Copies cookies into its own browser. |
+| X / Twitter | 4 public sources | Experimental. All 4 actions shipped unverified in v1.6.3 because the test login expired. |
+| Reddit | Public arctic-shift API | Login for search and subreddit access |
+| Chinese platforms | None | Bilibili, Xiaohongshu, V2EX, Xueqiu, BOSS Zhipin, Xiaoyuzhou |
+| Account ban risk | None, no account used | Xiaohongshu ban warning reported after 2 days of use ([#498](https://github.com/Panniantong/Agent-Reach/issues/498)) |
 
-## How this was verified
-
-- 7/7 platforms returned `ok: true` on 2026-09-01
-- X and YouTube re-tested green on 2026-12-27; the sample output above is from that run
-- Reddit upstream was down at re-test time, noted in Status
+</details>
 
 ## License
 
-MIT
+[MIT](LICENSE)
