@@ -1,0 +1,87 @@
+{"kind": "local", "engine": "curl", "page": "/static", "rep": 0, "ms": 7.5, "cpu_s": 0.0, "rss_mb": 12.2, "rc": 0, "out_len": 5254}
+{"kind": "local", "engine": "curl", "page": "/static", "rep": 1, "ms": 7.4, "cpu_s": 0.0, "rss_mb": 12.5, "rc": 0, "out_len": 5254}
+{"kind": "local", "engine": "curl", "page": "/static", "rep": 2, "ms": 6.0, "cpu_s": 0.0, "rss_mb": 12.6, "rc": 0, "out_len": 5254}
+{"kind": "local", "engine": "curl", "page": "/js", "rep": 0, "ms": 5.9, "cpu_s": 0.0, "rss_mb": 12.3, "rc": 0, "out_len": 235}
+{"kind": "local", "engine": "curl", "page": "/js", "rep": 1, "ms": 7.9, "cpu_s": 0.0, "rss_mb": 12.6, "rc": 0, "out_len": 235}
+{"kind": "local", "engine": "curl", "page": "/js", "rep": 2, "ms": 5.7, "cpu_s": 0.0, "rss_mb": 12.5, "rc": 0, "out_len": 235}
+{"kind": "local", "engine": "curl", "page": "/big", "rep": 0, "ms": 7.5, "cpu_s": 0.0, "rss_mb": 12.7, "rc": 0, "out_len": 201}
+{"kind": "local", "engine": "curl", "page": "/big", "rep": 1, "ms": 7.3, "cpu_s": 0.0, "rss_mb": 12.6, "rc": 0, "out_len": 201}
+{"kind": "local", "engine": "curl", "page": "/big", "rep": 2, "ms": 5.8, "cpu_s": 0.0, "rss_mb": 12.5, "rc": 0, "out_len": 201}
+{"kind": "local", "engine": "crawl4ai", "page": "/static", "rep": 0, "ms": 32.6, "cpu_s": null, "rss_mb": null, "rc": 0, "out_len": 4866}
+{"kind": "local", "engine": "crawl4ai", "page": "/static", "rep": 1, "ms": 11.1, "cpu_s": null, "rss_mb": null, "rc": 0, "out_len": 4866}
+{"kind": "local", "engine": "crawl4ai", "page": "/static", "rep": 2, "ms": 10.6, "cpu_s": null, "rss_mb": null, "rc": 0, "out_len": 4866}
+{"kind": "local", "engine": "crawl4ai", "page": "/js", "rep": 0, "ms": 196.0, "cpu_s": null, "rss_mb": null, "rc": 0, "out_len": 0}
+{"kind": "local", "engine": "crawl4ai", "page": "/js", "rep": 1, "ms": 20.7, "cpu_s": null, "rss_mb": null, "rc": 0, "out_len": 8}
+{"kind": "local", "engine": "crawl4ai", "page": "/js", "rep": 2, "ms": 21.9, "cpu_s": null, "rss_mb": null, "rc": 0, "out_len": 8}
+{"kind": "local", "engine": "crawl4ai", "page": "/big", "rep": 0, "ms": 220.6, "cpu_s": null, "rss_mb": null, "rc": 0, "out_len": 21690}
+{"kind": "local", "engine": "crawl4ai", "page": "/big", "rep": 1, "ms": 20.0, "cpu_s": null, "rss_mb": null, "rc": 0, "out_len": 21690}
+{"kind": "local", "engine": "crawl4ai", "page": "/big", "rep": 2, "ms": 21.1, "cpu_s": null, "rss_mb": null, "rc": 0, "out_len": 21690}
+{"kind": "local", "engine": "blood-md", "page": "/static", "rep": 0, "ms": 6.5, "cpu_s": 0.0, "rss_mb": 16.6, "rc": 0, "out_len": 4867}
+{"kind": "local", "engine": "blood-md", "page": "/static", "rep": 1, "ms": 5.5, "cpu_s": 0.0, "rss_mb": 14.7, "rc": 0, "out_len": 4867}
+{"kind": "local", "engine": "blood-md", "page": "/static", "rep": 2, "ms": 5.7, "cpu_s": 0.0, "rss_mb": 16.7, "rc": 0, "out_len": 4867}
+{"kind": "local", "engine": "blood-md", "page": "/js", "rep": 0, "ms": 8.4, "cpu_s": 0.0, "rss_mb": 19.1, "rc": 0, "out_len": 29}
+{"kind": "local", "engine": "blood-md", "page": "/js", "rep": 1, "ms": 7.9, "cpu_s": 0.0, "rss_mb": 19.4, "rc": 0, "out_len": 29}
+{"kind": "local", "engine": "blood-md", "page": "/js", "rep": 2, "ms": 7.0, "cpu_s": 0.0, "rss_mb": 19.5, "rc": 0, "out_len": 29}
+{"kind": "local", "engine": "blood-md", "page": "/big", "rep": 0, "ms": 8.8, "cpu_s": 0.0, "rss_mb": 19.9, "rc": 0, "out_len": 22889}
+{"kind": "local", "engine": "blood-md", "page": "/big", "rep": 1, "ms": 7.7, "cpu_s": 0.0, "rss_mb": 20.3, "rc": 0, "out_len": 22889}
+{"kind": "local", "engine": "blood-md", "page": "/big", "rep": 2, "ms": 9.1, "cpu_s": 0.0, "rss_mb": 20.0, "rc": 0, "out_len": 22889}
+{"kind": "local", "engine": "blood-html", "page": "/static", "rep": 0, "ms": 5.5, "cpu_s": 0.0, "rss_mb": 14.8, "rc": 0, "out_len": 5254}
+{"kind": "local", "engine": "blood-html", "page": "/static", "rep": 1, "ms": 4.6, "cpu_s": 0.0, "rss_mb": 15.1, "rc": 0, "out_len": 5254}
+{"kind": "local", "engine": "blood-html", "page": "/static", "rep": 2, "ms": 5.1, "cpu_s": 0.0, "rss_mb": 15.0, "rc": 0, "out_len": 5254}
+{"kind": "local", "engine": "blood-html", "page": "/js", "rep": 0, "ms": 8.2, "cpu_s": 0.0, "rss_mb": 18.2, "rc": 0, "out_len": 258}
+{"kind": "local", "engine": "blood-html", "page": "/js", "rep": 1, "ms": 8.8, "cpu_s": 0.0, "rss_mb": 18.5, "rc": 0, "out_len": 258}
+{"kind": "local", "engine": "blood-html", "page": "/js", "rep": 2, "ms": 8.1, "cpu_s": 0.0, "rss_mb": 18.5, "rc": 0, "out_len": 258}
+{"kind": "local", "engine": "blood-html", "page": "/big", "rep": 0, "ms": 6.8, "cpu_s": 0.0, "rss_mb": 18.6, "rc": 0, "out_len": 29093}
+{"kind": "local", "engine": "blood-html", "page": "/big", "rep": 1, "ms": 8.1, "cpu_s": 0.0, "rss_mb": 18.7, "rc": 0, "out_len": 29093}
+{"kind": "local", "engine": "blood-html", "page": "/big", "rep": 2, "ms": 7.7, "cpu_s": 0.0, "rss_mb": 18.8, "rc": 0, "out_len": 29093}
+{"kind": "concurrency", "engine": "curl", "page": "n=1", "n": 1, "wall_ms": 22.6, "ok": 3, "jobs": 3}
+{"kind": "concurrency", "engine": "curl", "page": "n=3", "n": 3, "wall_ms": 30.8, "ok": 12, "jobs": 12}
+{"kind": "concurrency", "engine": "curl", "page": "n=5", "n": 5, "wall_ms": 20.7, "ok": 12, "jobs": 12}
+{"kind": "concurrency", "engine": "curl", "page": "n=10", "n": 10, "wall_ms": 13.4, "ok": 12, "jobs": 12}
+{"kind": "concurrency", "engine": "blood-md", "page": "n=1", "n": 1, "wall_ms": 20.2, "ok": 3, "jobs": 3}
+{"kind": "concurrency", "engine": "blood-md", "page": "n=3", "n": 3, "wall_ms": 31.7, "ok": 12, "jobs": 12}
+{"kind": "concurrency", "engine": "blood-md", "page": "n=5", "n": 5, "wall_ms": 19.8, "ok": 12, "jobs": 12}
+{"kind": "concurrency", "engine": "blood-md", "page": "n=10", "n": 10, "wall_ms": 16.0, "ok": 12, "jobs": 12}
+{"kind": "concurrency", "engine": "crawl4ai", "page": "n=1", "n": 1, "wall_ms": 57.9, "ok": 3, "jobs": 3}
+{"kind": "concurrency", "engine": "crawl4ai", "page": "n=3", "n": 3, "wall_ms": 182.0, "ok": 12, "jobs": 12}
+{"kind": "concurrency", "engine": "crawl4ai", "page": "n=5", "n": 5, "wall_ms": 187.3, "ok": 12, "jobs": 12}
+{"kind": "concurrency", "engine": "crawl4ai", "page": "n=10", "n": 10, "wall_ms": 171.7, "ok": 12, "jobs": 12}
+{"kind": "live", "engine": "curl", "page": "github", "url": "https://github.com/context-dot-dev/blood-browser", "ms": 848.8, "cpu_s": 0.01, "rss_mb": 15.4, "rc": 0, "out_len": 377717, "token_hit": true}
+{"kind": "live", "engine": "crawl4ai", "page": "github", "url": "https://github.com/context-dot-dev/blood-browser", "ms": 948.3, "cpu_s": null, "rss_mb": null, "rc": 0, "out_len": 7564, "token_hit": true}
+{"kind": "live", "engine": "blood-md", "page": "github", "url": "https://github.com/context-dot-dev/blood-browser", "ms": 4001.8, "cpu_s": 0.76, "rss_mb": 182.1, "rc": 0, "out_len": 13541, "token_hit": true}
+{"kind": "live", "engine": "curl", "page": "docs", "url": "https://docs.python.org/3/library/asyncio.html", "ms": 416.5, "cpu_s": 0.0, "rss_mb": 15.9, "rc": 0, "out_len": 25454, "token_hit": true}
+{"kind": "live", "engine": "crawl4ai", "page": "docs", "url": "https://docs.python.org/3/library/asyncio.html", "ms": 199.0, "cpu_s": null, "rss_mb": null, "rc": 0, "out_len": 2229, "token_hit": true}
+{"kind": "live", "engine": "blood-md", "page": "docs", "url": "https://docs.python.org/3/library/asyncio.html", "ms": 1025.3, "cpu_s": 0.03, "rss_mb": 56.7, "rc": 0, "out_len": 5343, "token_hit": true}
+{"kind": "live", "engine": "curl", "page": "paper", "url": "https://arxiv.org/abs/1706.03762", "ms": 1959.1, "cpu_s": 0.0, "rss_mb": 15.5, "rc": 0, "out_len": 43071, "token_hit": true}
+{"kind": "live", "engine": "crawl4ai", "page": "paper", "url": "https://arxiv.org/abs/1706.03762", "ms": 516.0, "cpu_s": null, "rss_mb": null, "rc": 0, "out_len": 3173, "token_hit": true}
+{"kind": "live", "engine": "blood-md", "page": "paper", "url": "https://arxiv.org/abs/1706.03762", "ms": 2568.4, "cpu_s": 0.06, "rss_mb": 43.7, "rc": 0, "out_len": 6180, "token_hit": true}
+{"kind": "live", "engine": "curl", "page": "static", "url": "https://example.com", "ms": 1040.7, "cpu_s": 0.0, "rss_mb": 16.3, "rc": 0, "out_len": 577, "token_hit": true}
+{"kind": "live", "engine": "crawl4ai", "page": "static", "url": "https://example.com", "ms": 450.4, "cpu_s": null, "rss_mb": null, "rc": 0, "out_len": 953, "token_hit": true}
+{"kind": "live", "engine": "blood-md", "page": "static", "url": "https://example.com", "ms": 588.8, "cpu_s": 0.0, "rss_mb": 24.4, "rc": 0, "out_len": 959, "token_hit": true}
+{"kind": "live", "engine": "curl", "page": "ai-news", "url": "https://www.anthropic.com/news", "ms": 785.3, "cpu_s": 0.0, "rss_mb": 16.4, "rc": 0, "out_len": 349543, "token_hit": true}
+{"kind": "live", "engine": "crawl4ai", "page": "ai-news", "url": "https://www.anthropic.com/news", "ms": 828.4, "cpu_s": null, "rss_mb": null, "rc": 0, "out_len": 2096, "token_hit": true}
+{"kind": "live", "engine": "blood-md", "page": "ai-news", "url": "https://www.anthropic.com/news", "ms": 1275.6, "cpu_s": 0.39, "rss_mb": 108.2, "rc": 0, "out_len": 300, "token_hit": true}
+{"kind": "live", "engine": "curl", "page": "js-heavy", "url": "https://react.dev/", "ms": 322.8, "cpu_s": 0.0, "rss_mb": 15.8, "rc": 0, "out_len": 252483, "token_hit": true}
+{"kind": "live", "engine": "crawl4ai", "page": "js-heavy", "url": "https://react.dev/", "ms": 340.5, "cpu_s": null, "rss_mb": null, "rc": 0, "out_len": 3711, "token_hit": true}
+{"kind": "live", "engine": "blood-md", "page": "js-heavy", "url": "https://react.dev/", "ms": 867.5, "cpu_s": 0.2, "rss_mb": 95.9, "rc": 0, "out_len": 15609, "token_hit": true}
+{"kind": "live", "engine": "curl", "page": "x", "url": "https://x.com/trending_repos/status/2137156988572197079", "ms": 555.4, "cpu_s": 0.0, "rss_mb": 15.3, "rc": 0, "out_len": 17147, "token_hit": false}
+{"kind": "live", "engine": "crawl4ai", "page": "x", "url": "https://x.com/trending_repos/status/2137156988572197079", "ms": 554.5, "cpu_s": null, "rss_mb": null, "rc": 0, "out_len": 1, "token_hit": false}
+{"kind": "live", "engine": "blood-md", "page": "x", "url": "https://x.com/trending_repos/status/2137156988572197079", "ms": 10007.6, "cpu_s": null, "rss_mb": null, "rc": 5, "out_len": 0, "token_hit": false}
+{"kind": "live", "engine": "curl", "page": "youtube", "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ", "ms": 6476.8, "cpu_s": 0.02, "rss_mb": 15.7, "rc": 0, "out_len": 1447920, "token_hit": true}
+{"kind": "live", "engine": "crawl4ai", "page": "youtube", "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ", "ms": 3373.9, "cpu_s": null, "rss_mb": null, "rc": 0, "out_len": 2084, "token_hit": true}
+{"kind": "live", "engine": "blood-md", "page": "youtube", "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ", "ms": 3882.8, "cpu_s": 2.79, "rss_mb": 544.2, "rc": 0, "out_len": 1044, "token_hit": true}
+{"kind": "live", "engine": "curl", "page": "bluesky", "url": "https://bsky.app/profile/trungles.com/post/3n5j4wsbv622a", "ms": 1183.9, "cpu_s": 0.0, "rss_mb": 15.2, "rc": 0, "out_len": 40798, "token_hit": true}
+{"kind": "live", "engine": "crawl4ai", "page": "bluesky", "url": "https://bsky.app/profile/trungles.com/post/3n5j4wsbv622a", "ms": 5775.5, "cpu_s": null, "rss_mb": null, "rc": 0, "out_len": 1, "token_hit": false}
+{"kind": "live", "engine": "blood-md", "page": "bluesky", "url": "https://bsky.app/profile/trungles.com/post/3n5j4wsbv622a", "ms": 9031.2, "cpu_s": 1.24, "rss_mb": 234.8, "rc": 0, "out_len": 14125, "token_hit": true}
+{"kind": "live", "engine": "curl", "page": "tiktok", "url": "https://www.tiktok.com/@scout2015/video/6718335390845095173", "ms": 747.4, "cpu_s": 0.0, "rss_mb": 16.4, "rc": 0, "out_len": 86221, "token_hit": false}
+{"kind": "live", "engine": "crawl4ai", "page": "tiktok", "url": "https://www.tiktok.com/@scout2015/video/6718335390845095173", "ms": 2365.4, "cpu_s": null, "rss_mb": null, "rc": 0, "out_len": 1344, "token_hit": false}
+{"kind": "live", "engine": "blood-md", "page": "tiktok", "url": "https://www.tiktok.com/@scout2015/video/6718335390845095173", "ms": 1201.0, "cpu_s": 0.15, "rss_mb": 72.0, "rc": 0, "out_len": 507, "token_hit": false}
+{"kind": "live", "engine": "curl", "page": "instagram", "url": "https://www.instagram.com/p/DhBVuKdmHpk/", "ms": 993.4, "cpu_s": 0.0, "rss_mb": 15.8, "rc": 0, "out_len": 604274, "token_hit": true}
+{"kind": "live", "engine": "crawl4ai", "page": "instagram", "url": "https://www.instagram.com/p/DhBVuKdmHpk/", "ms": 2011.5, "cpu_s": null, "rss_mb": null, "rc": 0, "out_len": 14374, "token_hit": true}
+{"kind": "live", "engine": "blood-md", "page": "instagram", "url": "https://www.instagram.com/p/DhBVuKdmHpk/", "ms": 2473.1, "cpu_s": 0.6, "rss_mb": 209.4, "rc": 0, "out_len": 13697, "token_hit": true}
+{"kind": "live", "engine": "curl", "page": "threads", "url": "https://www.threads.net/@zuck/post/DhD-7YKEjlC", "ms": 1870.9, "cpu_s": 0.01, "rss_mb": 16.4, "rc": 0, "out_len": 702740, "token_hit": true}
+{"kind": "live", "engine": "crawl4ai", "page": "threads", "url": "https://www.threads.net/@zuck/post/DhD-7YKEjlC", "ms": 5387.3, "cpu_s": null, "rss_mb": null, "rc": 0, "out_len": 3772, "token_hit": true}
+{"kind": "live", "engine": "blood-md", "page": "threads", "url": "https://www.threads.net/@zuck/post/DhD-7YKEjlC", "ms": 7549.1, "cpu_s": 1.83, "rss_mb": 358.3, "rc": 0, "out_len": 20728, "token_hit": true}
+{"kind": "live", "engine": "curl", "page": "reddit", "url": "https://www.reddit.com/r/webdev/comments/1bukbjl/modern_headless_browser_for_automation_and/", "ms": 169.3, "cpu_s": 0.01, "rss_mb": 15.4, "rc": 0, "out_len": 8466, "token_hit": true}
+{"kind": "live", "engine": "crawl4ai", "page": "reddit", "url": "https://www.reddit.com/r/webdev/comments/1bukbjl/modern_headless_browser_for_automation_and/", "ms": 1752.8, "cpu_s": null, "rss_mb": null, "rc": 0, "out_len": 6479, "token_hit": true}
+{"kind": "live", "engine": "blood-md", "page": "reddit", "url": "https://www.reddit.com/r/webdev/comments/1bukbjl/modern_headless_browser_for_automation_and/", "ms": 7077.2, "cpu_s": 5.22, "rss_mb": 805.9, "rc": 0, "out_len": 31967, "token_hit": true}

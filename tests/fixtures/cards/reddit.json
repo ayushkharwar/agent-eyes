@@ -1,0 +1,25 @@
+{
+ "platform": "reddit",
+ "url": "https://www.reddit.com/r/webdev/comments/1bukbjl/example_post/",
+ "id": "1bukbjl",
+ "author": {
+  "handle": "u/example_dev",
+  "name": null,
+  "followers": null
+ },
+ "text": "What is the lightest headless browser you actually use for scraping in CI? Looking for low memory and a simple CLI.",
+ "created_at": "2026-12-27T18:04:00Z",
+ "metrics": {
+  "likes": 318,
+  "comments": 74,
+  "shares": null,
+  "views": null
+ },
+ "media": {
+  "photos": [],
+  "videos": []
+ },
+ "source_method": "arctic-shift",
+ "reason": null,
+ "ok": true
+}

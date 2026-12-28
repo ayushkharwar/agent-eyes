@@ -1,0 +1,434 @@
+{
+ "version": 1,
+ "note": "Predefined expected content per benchmark URL. validate(): min_chars, wall markers in first 4000 chars, any token, post_id in text only when require_post_id is true. Phase auto/agenteyes also check row id == post_id for post URLs.",
+ "urls": {
+  "https://github.com/context-dot-dev/blood-browser": {
+   "category": "github",
+   "tokens": [
+    "blood-browser"
+   ],
+   "min_chars": 300,
+   "wall_reject": true,
+   "post_id": null,
+   "require_post_id": false
+  },
+  "https://github.com/context-dot-dev/blood-browser/issues/307": {
+   "category": "github",
+   "tokens": [
+    "307"
+   ],
+   "min_chars": 300,
+   "wall_reject": true,
+   "post_id": null,
+   "require_post_id": false
+  },
+  "https://github.com/NousResearch/hermes-agent": {
+   "category": "github",
+   "tokens": [
+    "hermes-agent"
+   ],
+   "min_chars": 300,
+   "wall_reject": true,
+   "post_id": null,
+   "require_post_id": false
+  },
+  "https://github.com/trending": {
+   "category": "github",
+   "tokens": [
+    "trending"
+   ],
+   "min_chars": 300,
+   "wall_reject": true,
+   "post_id": null,
+   "require_post_id": false
+  },
+  "https://developer.mozilla.org/en-US/docs/Web/JavaScript": {
+   "category": "docs",
+   "tokens": [
+    "javascript"
+   ],
+   "min_chars": 300,
+   "wall_reject": true,
+   "post_id": null,
+   "require_post_id": false
+  },
+  "https://docs.python.org/3/library/asyncio.html": {
+   "category": "docs",
+   "tokens": [
+    "asyncio"
+   ],
+   "min_chars": 300,
+   "wall_reject": true,
+   "post_id": null,
+   "require_post_id": false
+  },
+  "https://doc.rust-lang.org/book/title-page.html": {
+   "category": "docs",
+   "tokens": [
+    "rust"
+   ],
+   "min_chars": 300,
+   "wall_reject": true,
+   "post_id": null,
+   "require_post_id": false
+  },
+  "https://docs.docker.com/get-started/": {
+   "category": "docs",
+   "tokens": [
+    "docker"
+   ],
+   "min_chars": 300,
+   "wall_reject": true,
+   "post_id": null,
+   "require_post_id": false
+  },
+  "https://blood-lang.org/": {
+   "category": "docs",
+   "tokens": [
+    "blood"
+   ],
+   "min_chars": 300,
+   "wall_reject": true,
+   "post_id": null,
+   "require_post_id": false
+  },
+  "https://www.w3.org/TR/css-grid-2/": {
+   "category": "docs",
+   "tokens": [
+    "css grid"
+   ],
+   "min_chars": 300,
+   "wall_reject": true,
+   "post_id": null,
+   "require_post_id": false
+  },
+  "https://openai.com/news/": {
+   "category": "ai-news",
+   "tokens": [
+    "openai"
+   ],
+   "min_chars": 300,
+   "wall_reject": true,
+   "post_id": null,
+   "require_post_id": false
+  },
+  "https://www.anthropic.com/news": {
+   "category": "ai-news",
+   "tokens": [
+    "anthropic"
+   ],
+   "min_chars": 300,
+   "wall_reject": true,
+   "post_id": null,
+   "require_post_id": false
+  },
+  "https://huggingface.co/blog": {
+   "category": "ai-news",
+   "tokens": [
+    "hugging face"
+   ],
+   "min_chars": 300,
+   "wall_reject": true,
+   "post_id": null,
+   "require_post_id": false
+  },
+  "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/": {
+   "category": "ai-news",
+   "tokens": [
+    "north korean"
+   ],
+   "min_chars": 300,
+   "wall_reject": true,
+   "post_id": null,
+   "require_post_id": false
+  },
+  "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/": {
+   "category": "ai-news",
+   "tokens": [
+    "influencers"
+   ],
+   "min_chars": 300,
+   "wall_reject": true,
+   "post_id": null,
+   "require_post_id": false
+  },
+  "https://arxiv.org/abs/1706.03762": {
+   "category": "paper",
+   "tokens": [
+    "attention is all you need"
+   ],
+   "min_chars": 300,
+   "wall_reject": true,
+   "post_id": null,
+   "require_post_id": false
+  },
+  "https://arxiv.org/abs/2005.11401": {
+   "category": "paper",
+   "tokens": [
+    "retrieval-augmented"
+   ],
+   "min_chars": 300,
+   "wall_reject": true,
+   "post_id": null,
+   "require_post_id": false
+  },
+  "https://arxiv.org/abs/1810.04805": {
+   "category": "paper",
+   "tokens": [
+    "bert"
+   ],
+   "min_chars": 300,
+   "wall_reject": true,
+   "post_id": null,
+   "require_post_id": false
+  },
+  "https://www.nature.com/articles/s41586-020-2649-2": {
+   "category": "paper",
+   "tokens": [
+    "numpy"
+   ],
+   "min_chars": 300,
+   "wall_reject": true,
+   "post_id": null,
+   "require_post_id": false
+  },
+  "https://example.com": {
+   "category": "static",
+   "tokens": [
+    "example domain",
+    "documentation examples"
+   ],
+   "min_chars": 300,
+   "wall_reject": true,
+   "post_id": null,
+   "require_post_id": false
+  },
+  "https://en.wikipedia.org/wiki/Web_browser": {
+   "category": "static",
+   "tokens": [
+    "web browser"
+   ],
+   "min_chars": 300,
+   "wall_reject": true,
+   "post_id": null,
+   "require_post_id": false
+  },
+  "https://paulgraham.com/greatwork.html": {
+   "category": "static",
+   "tokens": [
+    "great work"
+   ],
+   "min_chars": 300,
+   "wall_reject": true,
+   "post_id": null,
+   "require_post_id": false
+  },
+  "https://martinfowler.com/bliki/TwoHardThings.html": {
+   "category": "static",
+   "tokens": [
+    "two hard things"
+   ],
+   "min_chars": 300,
+   "wall_reject": true,
+   "post_id": null,
+   "require_post_id": false
+  },
+  "https://news.ycombinator.com/": {
+   "category": "static",
+   "tokens": [
+    "hacker news"
+   ],
+   "min_chars": 300,
+   "wall_reject": true,
+   "post_id": null,
+   "require_post_id": false
+  },
+  "https://www.rust-lang.org/": {
+   "category": "static",
+   "tokens": [
+    "rust"
+   ],
+   "min_chars": 300,
+   "wall_reject": true,
+   "post_id": null,
+   "require_post_id": false
+  },
+  "https://httpbin.org/html": {
+   "category": "static",
+   "tokens": [
+    "herman"
+   ],
+   "min_chars": 300,
+   "wall_reject": true,
+   "post_id": null,
+   "require_post_id": false
+  },
+  "https://react.dev/": {
+   "category": "js-heavy",
+   "tokens": [
+    "react"
+   ],
+   "min_chars": 300,
+   "wall_reject": true,
+   "post_id": null,
+   "require_post_id": false
+  },
+  "https://www.bbc.com/news": {
+   "category": "js-heavy",
+   "tokens": [
+    "bbc"
+   ],
+   "min_chars": 300,
+   "wall_reject": true,
+   "post_id": null,
+   "require_post_id": false
+  },
+  "https://www.cloudflare.com/": {
+   "category": "js-heavy",
+   "tokens": [
+    "cloudflare"
+   ],
+   "min_chars": 300,
+   "wall_reject": true,
+   "post_id": null,
+   "require_post_id": false
+  },
+  "https://redis.io/docs/latest/develop/": {
+   "category": "js-heavy",
+   "tokens": [
+    "redis"
+   ],
+   "min_chars": 300,
+   "wall_reject": true,
+   "post_id": null,
+   "require_post_id": false
+  },
+  "https://www.wired.com/gallery/the-best-puffer-jacket/": {
+   "category": "js-heavy",
+   "tokens": [
+    "puffer"
+   ],
+   "min_chars": 300,
+   "wall_reject": true,
+   "post_id": null,
+   "require_post_id": false
+  },
+  "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting": {
+   "category": "js-heavy",
+   "tokens": [
+    "cybersecurity"
+   ],
+   "min_chars": 300,
+   "wall_reject": true,
+   "post_id": null,
+   "require_post_id": false
+  },
+  "https://www.google.com/search?q=headless+browser": {
+   "category": "js-heavy",
+   "tokens": [
+    "headless"
+   ],
+   "min_chars": 300,
+   "wall_reject": true,
+   "post_id": null,
+   "require_post_id": false
+  },
+  "https://www.amazon.com/": {
+   "category": "js-heavy",
+   "tokens": [
+    "amazon"
+   ],
+   "min_chars": 300,
+   "wall_reject": true,
+   "post_id": null,
+   "require_post_id": false
+  },
+  "https://x.com/trending_repos/status/2137156988572197079": {
+   "category": "x",
+   "tokens": [
+    "trending repos",
+    "trending_repos"
+   ],
+   "min_chars": 300,
+   "wall_reject": true,
+   "post_id": "2137156988572197079",
+   "require_post_id": true
+  },
+  "https://www.reddit.com/r/webdev/comments/1bukbjl/modern_headless_browser_for_automation_and/": {
+   "category": "reddit",
+   "tokens": [
+    "headless"
+   ],
+   "min_chars": 300,
+   "wall_reject": true,
+   "post_id": "1bukbjl",
+   "require_post_id": true
+  },
+  "https://www.instagram.com/p/DhBVuKdmHpk/": {
+   "category": "instagram",
+   "tokens": [],
+   "min_chars": 50,
+   "wall_reject": true,
+   "post_id": "DhBVuKdmHpk",
+   "require_post_id": false
+  },
+  "https://www.threads.net/@zuck/post/DhD-7YKEjlC": {
+   "category": "threads",
+   "tokens": [],
+   "min_chars": 50,
+   "wall_reject": true,
+   "post_id": "DhD-7YKEjlC",
+   "require_post_id": false
+  },
+  "https://www.tiktok.com/@scout2015/video/6718335390845095173": {
+   "category": "tiktok",
+   "tokens": [
+    "scout2015"
+   ],
+   "min_chars": 300,
+   "wall_reject": true,
+   "post_id": "6718335390845095173",
+   "require_post_id": false
+  },
+  "https://www.youtube.com/watch?v=dQw4w9WgXcQ": {
+   "category": "youtube",
+   "tokens": [
+    "rick astley",
+    "never gonna"
+   ],
+   "min_chars": 300,
+   "wall_reject": true,
+   "post_id": "dQw4w9WgXcQ",
+   "require_post_id": true
+  },
+  "https://www.youtube.com/watch?v=aircAruvnKk": {
+   "category": "youtube",
+   "tokens": [
+    "neural network",
+    "3blue1brown"
+   ],
+   "min_chars": 300,
+   "wall_reject": true,
+   "post_id": "aircAruvnKk",
+   "require_post_id": true
+  },
+  "https://bsky.app/profile/trungles.com/post/3n5j4wsbv622a": {
+   "category": "bluesky",
+   "tokens": [
+    "trungles"
+   ],
+   "min_chars": 300,
+   "wall_reject": true,
+   "post_id": "3n5j4wsbv622a",
+   "require_post_id": false
+  },
+  "https://www.threads.net/@zuck/post/DhBo9uzkuuy": {
+   "category": "threads",
+   "tokens": [],
+   "min_chars": 50,
+   "wall_reject": true,
+   "post_id": "DhBo9uzkuuy",
+   "require_post_id": false
+  }
+ }
+}

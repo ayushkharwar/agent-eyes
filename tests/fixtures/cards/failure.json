@@ -1,0 +1,25 @@
+{
+ "platform": "reddit",
+ "url": "https://www.reddit.com/r/webdev/comments/1bukbjl/modern_headless_browser_for_automation_and/",
+ "id": null,
+ "author": {
+  "handle": null,
+  "name": null,
+  "followers": null
+ },
+ "text": null,
+ "created_at": null,
+ "metrics": {
+  "likes": null,
+  "comments": null,
+  "shares": null,
+  "views": null
+ },
+ "media": {
+  "photos": [],
+  "videos": []
+ },
+ "source_method": null,
+ "reason": null,
+ "ok": false
+}

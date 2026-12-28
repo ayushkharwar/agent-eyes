@@ -1,0 +1,188 @@
+{
+ "old": [
+  {
+   "url": "https://github.com/context-dot-dev/blood-browser",
+   "ok": false,
+   "method": "no platform matched",
+   "textlen": 0,
+   "ms": 41
+  },
+  {
+   "url": "https://docs.python.org/3/library/asyncio.html",
+   "ok": false,
+   "method": "no platform matched",
+   "textlen": 0,
+   "ms": 41
+  },
+  {
+   "url": "https://arxiv.org/abs/1706.03762",
+   "ok": false,
+   "method": "no platform matched",
+   "textlen": 0,
+   "ms": 36
+  },
+  {
+   "url": "https://example.com",
+   "ok": false,
+   "method": "no platform matched",
+   "textlen": 0,
+   "ms": 36
+  },
+  {
+   "url": "https://www.anthropic.com/news",
+   "ok": false,
+   "method": "no platform matched",
+   "textlen": 0,
+   "ms": 36
+  },
+  {
+   "url": "https://react.dev/",
+   "ok": false,
+   "method": "no platform matched",
+   "textlen": 0,
+   "ms": 35
+  },
+  {
+   "url": "https://x.com/trending_repos/status/2137156988572197079",
+   "ok": true,
+   "method": "fxtwitter",
+   "textlen": 274,
+   "ms": 2855
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+   "ok": true,
+   "method": "youtube-watch-html",
+   "textlen": 2000,
+   "ms": 1155
+  },
+  {
+   "url": "https://bsky.app/profile/trungles.com/post/3n5j4wsbv622a",
+   "ok": true,
+   "method": "bluesky-public-api",
+   "textlen": 36,
+   "ms": 1369
+  },
+  {
+   "url": "https://www.tiktok.com/@scout2015/video/6718335390845095173",
+   "ok": true,
+   "method": "tikwm",
+   "textlen": 82,
+   "ms": 2560
+  },
+  {
+   "url": "https://www.instagram.com/p/DhBVuKdmHpk/",
+   "ok": true,
+   "method": "ig-embed-captioned",
+   "textlen": 0,
+   "ms": 3624
+  },
+  {
+   "url": "https://www.threads.net/@zuck/post/DhD-7YKEjlC",
+   "ok": false,
+   "method": null,
+   "textlen": 0,
+   "ms": 7351
+  },
+  {
+   "url": "https://www.reddit.com/r/webdev/comments/1bukbjl/modern_headless_browser_for_automation_and/",
+   "ok": false,
+   "method": null,
+   "textlen": 0,
+   "ms": 13211
+  }
+ ],
+ "new": [
+  {
+   "url": "https://github.com/context-dot-dev/blood-browser",
+   "ok": false,
+   "method": "no platform matched",
+   "textlen": 0,
+   "ms": 35
+  },
+  {
+   "url": "https://docs.python.org/3/library/asyncio.html",
+   "ok": false,
+   "method": "no platform matched",
+   "textlen": 0,
+   "ms": 36
+  },
+  {
+   "url": "https://arxiv.org/abs/1706.03762",
+   "ok": false,
+   "method": "no platform matched",
+   "textlen": 0,
+   "ms": 33
+  },
+  {
+   "url": "https://example.com",
+   "ok": false,
+   "method": "no platform matched",
+   "textlen": 0,
+   "ms": 33
+  },
+  {
+   "url": "https://www.anthropic.com/news",
+   "ok": false,
+   "method": "no platform matched",
+   "textlen": 0,
+   "ms": 33
+  },
+  {
+   "url": "https://react.dev/",
+   "ok": false,
+   "method": "no platform matched",
+   "textlen": 0,
+   "ms": 33
+  },
+  {
+   "url": "https://x.com/trending_repos/status/2137156988572197079",
+   "ok": true,
+   "method": "fxtwitter",
+   "textlen": 274,
+   "ms": 1564
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+   "ok": true,
+   "method": "youtube-watch-html",
+   "textlen": 2375,
+   "ms": 1036
+  },
+  {
+   "url": "https://bsky.app/profile/trungles.com/post/3n5j4wsbv622a",
+   "ok": true,
+   "method": "bluesky-public-api",
+   "textlen": 36,
+   "ms": 728
+  },
+  {
+   "url": "https://www.tiktok.com/@scout2015/video/6718335390845095173",
+   "ok": true,
+   "method": "tikwm",
+   "textlen": 82,
+   "ms": 2200
+  },
+  {
+   "url": "https://www.instagram.com/p/DhBVuKdmHpk/",
+   "ok": true,
+   "method": "ig-embed-captioned",
+   "textlen": 0,
+   "ms": 2289
+  },
+  {
+   "url": "https://www.threads.net/@zuck/post/DhD-7YKEjlC",
+   "ok": true,
+   "method": "threads-embed-browser",
+   "textlen": 0,
+   "ms": 11824
+  },
+  {
+   "url": "https://www.reddit.com/r/webdev/comments/1bukbjl/modern_headless_browser_for_automation_and/",
+   "ok": false,
+   "method": null,
+   "textlen": 0,
+   "ms": 6475
+  }
+ ]
+}

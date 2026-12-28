@@ -1,3 +1,6 @@
 __pycache__/
 *.pyc
 tweets.json
+build/
+dist/
+*.egg-info/

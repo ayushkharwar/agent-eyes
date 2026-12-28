@@ -1,0 +1,26 @@
+Full external review text: checks/REVIEW-2026-12-28-EXTERNAL.md. Summary of reproduced state before fixes: 9/9 external checks fail? No: 7 of 9 failed (2 controls passed), 66 repo tests passed, check_benchmarks reported login-page hit True.
+
+
+## Resolution (2026-12-28, same day)
+
+All items fixed locally; nothing pushed. No sudo or system policy change was used.
+Re-run: `python3 -m unittest discover -s tests` (now 116 tests: 66 prior + 50 new across both review rounds),
+`python3 checks/test_agent_eyes_review.py` (9/9), `python3 checks/check_benchmarks.py`.
+
+| Item | Status | Change | Evidence |
+| --- | --- | --- | --- |
+| Fix first 1: privileged AppArmor helper | Fixed | `scripts/chromium-sandbox-fix.sh` deleted. README, SECURITY, BENCHMARKS no longer recommend sudo or root browser runs. `scripts/chromium-sandbox-check.sh` is a read-only non-root diagnostic. Guidance: packaged browser with shipped profile, or isolated Blood container. | grep shows no `sudo` fix recommendation; check script prints userns probe + profile coverage |
+| Fix first 2: Blood out of auto routing without isolation | Fixed | `_blood_dump_dom` runs only the pinned Docker image (`BLOOD_IMAGE`) with `--read-only`, `--cap-drop ALL`, `--no-new-privileges`, `--pids-limit 256`, `--memory 2g`, `--cpus 2`, client env `{PATH,HOME,LANG}` only. Docker/image missing -> backend skipped (`auto` falls to Chromium; `blood` fails). Host `blood-browser` CLI and `BLOOD_BROWSER_BIN` removed. `webread.py` uses the same isolated launcher. Both use `_run_bounded` streaming caps (2 MB rendered, 4 MB HTTP). | `test_blood_dump_uses_hardened_docker_with_minimal_env`, `test_blood_requires_docker_isolation_and_never_uses_host_binary`, `test_run_bounded_caps_output_and_time`, webread tests |
+| Fix first 3: host/path validation and redirects | Fixed | All detectors use `urlsplit` hostname families plus path regexes. `http()` chases redirects manually: https only, non-private host, same site family, max 5 hops, `--max-filesize`. Browser loads allow only https Instagram/Threads hosts. | `test_http_redirect_chase_validates_each_hop`, `test_browser_routing_rejects_non_platform_and_private_hosts`, `test_detects_reject_spoofed_hosts` |
+| Defect 1: Blood login form skipped Chromium | Fixed | `_browser_dom(url, validate=...)` continues to the next backend when a candidate fails validation. | external check `test_wall_falls_through_to_valid_chromium_post` |
+| Defect 2: HTTP 200 loading shell blocked fallback | Fixed | `get_instagram` parses the HTTP body into a candidate; an empty shell falls through to the browser chain. | external check `test_unusable_http_200_still_tries_browser` |
+| Defect 3: caption starting with Error dropped | Fixed | `_bad_text` matches only exact error strings (plus trailing punctuation), no prefix regex. | external check `test_real_caption_starting_with_error`; `test_bad_text_no_longer_rejects_captions_with_phrases` |
+| Defect 4: YouTube 403 Forbidden tutorial rejected | Fixed | `_html_error` checks the title with the site suffix stripped and full-match error patterns; `_bad_text` exact-only; page must declare matching `videoId` when present. | external check `test_youtube_technical_title` |
+| Defect 5: Threads footer became the post | Fixed | `_threads_embed_content` removes footer/nav/header/script regions and boilerplate phrases. | external check `test_threads_footer_only_is_not_extracted` |
+| Defect 6: Reddit wrong id accepted | Fixed | arctic-shift rung drops a row whose `id` differs from the requested id and continues. | external check `test_requested_reddit_id_must_match` |
+| Schema change: removed Instagram post | Fixed | returns `ok: false`, `source_method: ig-embed(REMOVED)`, `reason: removed: ...`; new `reason` key on every result; SCHEMA and tests updated (old expectation intentionally changed). | external check `test_removed_post_is_not_success_policy_change`; `test_instagram_media_only_and_removed_marker` |
+| Benchmarks: validation | Fixed | `benchmarks/expected_content.json` predefines tokens, min length, wall rejection and post ids; wall pages are never hits; `hit_of` login-page test now False. v2 rows labeled keyword-only, timing evidence only. | `checks/check_benchmarks.py` prints `Does a login page score as a hit? False` |
+| Benchmarks: claims | Fixed | 2008 ms claim withdrawn: simulated sequential median is 2935.9 ms all trials / 1489.9 ms hits only. Hybrid labeled post-hoc simulation, not an executed router. | BENCHMARKS.md, check script output |
+| Benchmarks: auto sample | Fixed | Re-run via `bench2.py --phases auto` with backend, reason, media counts, elapsed; 10/15 no-text records now explained as media posts. | `benchmarks/runs/20261228-auto-v3/results.jsonl` (15/15 valid; 5 IG media-only, 10 Threads via isolated Blood) |
+| Benchmarks: concurrency claim | Fixed | Single-batch caveat documented; harness shuffles URL order per level; no default chosen. | BENCHMARKS.md; `shuffle_seed` in conc rows |
+| Benchmarks: reproducibility | Fixed | `--baseline`/`--candidate` explicit and validated; outputs to `benchmarks/runs/<run-id>/results.jsonl`; auto driver added; sanitized router at `integrations/webread.py`. | `bench2.py --help`; run dirs |
