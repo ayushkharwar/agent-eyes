@@ -89,13 +89,13 @@ All seven platforms use public sources only. You do not log in and no stored coo
 - Collect the text and the engagement numbers of several posts into one list.
 - Compare how the same news item appears on X, Bluesky and Reddit.
 - Read a public YouTube video description without watching the video.
-- Check whether a post still exists before you quote it.
+- Retrieve the text of a post, then check the original link before quoting it.
 
 ### Limitations
 
 Not every post works. The tool reports a failure instead of inventing content.
 
-- Private, deleted or login-gated content is unsupported. If the platform hides the post, Agent Eyes cannot read it.
+- Reddit results may come from archives. A result does not prove the post is still live, and a failed request does not prove it was deleted.
 - Platform availability can change without notice. A public source can block requests or disappear.
 - Some fields may be unavailable. A missing number stays empty (`null`) and is never filled with zero.
 - Video metadata extraction does not mean video understanding or transcription. Agent Eyes returns a link and basic details, not a description of what happens in the video.
@@ -115,7 +115,7 @@ python3 extract.py https://x.com/trending_repos/status/2137156988572197079 --car
 JSON is the default output. Add `--pretty` to indent it:
 
 ```bash
-python3 extract.py https://www.youtube.com/watch?v=dQw4w9WgXcQ --pretty
+python3 extract.py "https://www.youtube.com/watch?v=dQw4w9WgXcQ" --pretty
 ```
 
 <p align="center">

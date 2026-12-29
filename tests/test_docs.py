@@ -149,12 +149,14 @@ class DocsTests(unittest.TestCase):
 
     def test_readme_states_honest_limits(self):
         text = read("README.md")
-        for phrase in ("Private, deleted or login-gated content is unsupported",
+        for phrase in ("Reddit results may come from archives. A result does not prove the post is still live, and a failed request does not prove it was deleted.",
+                       "Retrieve the text of a post, then check the original link before quoting it.",
                        "Video metadata extraction does not mean video understanding or transcription",
                        "does not summarize or interpret posts itself",
                        "Some fields may be unavailable",
                        "Platform availability can change"):
             self.assertIn(phrase, text)
+        self.assertNotIn("Private, deleted or login-gated content is unsupported", text)
 
     def test_readme_demo_gif_is_disclosed_as_simulated(self):
         text = read("README.md")
