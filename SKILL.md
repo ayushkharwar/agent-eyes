@@ -21,6 +21,7 @@ profiles. Skip it for non-social sites; use a general web reader instead.
 
 Copy `extract.py` anywhere; it needs Python 3.10+ and `curl` on PATH. Nothing else.
 From a repo checkout you can also run `uvx --from . agent-eyes URL` (tested locally).
+Without a checkout, run `uvx --from git+https://github.com/ayushkharwar/agent-eyes agent-eyes URL` (verified remote method).
 
 ## Supported URL forms
 

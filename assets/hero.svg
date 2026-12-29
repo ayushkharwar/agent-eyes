@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="400" viewBox="0 0 880 400" role="img" aria-labelledby="he-t he-d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <title id="he-t">agent-eyes: a public post link becomes a structured JSON card</title>
+  <desc id="he-d">An Agent Eyes scanner reads the public post at https://x.com/trending_repos/status/2137156988572197079 and returns a structured JSON card for trending_repos with the post text Trending repository of the day, 307 likes, 5 replies and 17.7K views.</desc>
+  <defs>
+    <linearGradient id="he-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0c1524"/>
+      <stop offset="1" stop-color="#142d43"/>
+    </linearGradient>
+    <radialGradient id="he-glow-mint" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#60edcd" stop-opacity=".17"/>
+      <stop offset="1" stop-color="#60edcd" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="he-glow-cyan" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#80baff" stop-opacity=".15"/>
+      <stop offset="1" stop-color="#80baff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="he-dotfade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".2"/>
+      <stop offset=".55" stop-color="#ffffff" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".9"/>
+    </linearGradient>
+    <mask id="he-dotmask">
+      <rect x="0" y="0" width="880" height="400" fill="url(#he-dotfade)"/>
+    </mask>
+    <pattern id="he-dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1.2" fill="#8abce4" opacity=".42"/>
+    </pattern>
+    <linearGradient id="he-urlbg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0c1b2c"/>
+      <stop offset="1" stop-color="#081321"/>
+    </linearGradient>
+    <linearGradient id="he-sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#bffcf0" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="he-cardbg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#193852"/>
+      <stop offset="1" stop-color="#12293e"/>
+    </linearGradient>
+    <linearGradient id="he-accent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#60edcd"/>
+      <stop offset="1" stop-color="#80baff"/>
+    </linearGradient>
+    <linearGradient id="he-scan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#80baff" stop-opacity="0"/>
+      <stop offset=".3" stop-color="#60edcd" stop-opacity=".7"/>
+      <stop offset=".5" stop-color="#f2fffb"/>
+      <stop offset=".7" stop-color="#60edcd" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#80baff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="he-flow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#60edcd"/>
+      <stop offset="1" stop-color="#80baff"/>
+    </linearGradient>
+    <radialGradient id="he-iris" cx=".42" cy=".34" r=".72">
+      <stop offset="0" stop-color="#84f7df"/>
+      <stop offset="1" stop-color="#4fd2b4"/>
+    </radialGradient>
+    <clipPath id="he-frame">
+      <rect x="0" y="0" width="880" height="400" rx="24"/>
+    </clipPath>
+    <clipPath id="he-urlclip">
+      <rect x="40" y="82" width="800" height="108" rx="18"/>
+    </clipPath>
+    <clipPath id="he-eyeclip">
+      <path d="M-76 0Q0 -82 76 0Q0 82 -76 0Z"/>
+    </clipPath>
+    <style>
+      .he-scan{animation:he-scan 10s ease-in-out infinite}
+      .he-pupil{animation:he-pupil 10s ease-in-out infinite}
+      .he-brackets{animation:he-brackets 10s ease-in-out infinite}
+      .he-sheen{animation:he-sheen 10s ease-in-out infinite}
+      .he-flow{animation:he-flow 2s linear infinite}
+      .he-ping{animation:he-ping 2.5s ease-out infinite}
+      @keyframes he-scan{
+        0%,14%{opacity:0;transform:translateY(-46px)}
+        20%{opacity:1;transform:translateY(-22px)}
+        28%{opacity:1;transform:translateY(24px)}
+        33%{opacity:0;transform:translateY(46px)}
+        44%,68%{opacity:0;transform:translateY(-46px)}
+        72%{opacity:1;transform:translateY(-20px)}
+        78%{opacity:1;transform:translateY(10px)}
+        83%{opacity:1;transform:translateY(30px)}
+        87%{opacity:0;transform:translateY(46px)}
+        100%{opacity:0;transform:translateY(-46px)}}
+      @keyframes he-pupil{
+        0%,8%{transform:translate(0,0)}
+        34%{transform:translate(3px,-1px)}
+        50%{transform:translate(-2px,2px)}
+        64%,100%{transform:translate(0,0)}}
+      @keyframes he-brackets{
+        0%,12%,36%,64%,88%,100%{opacity:.92}
+        20%,28%,74%,82%{opacity:1}}
+      @keyframes he-sheen{
+        0%,12%{opacity:0;transform:translateX(0)}
+        16%{opacity:.75}
+        34%{opacity:0;transform:translateX(1000px)}
+        100%{opacity:0;transform:translateX(1000px)}}
+      @keyframes he-flow{to{stroke-dashoffset:-24}}
+      @keyframes he-ping{
+        0%{opacity:0}
+        12%{opacity:.7}
+        45%{opacity:.22}
+        70%,100%{opacity:0}}
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="879" height="399" rx="24" fill="url(#he-bg)" stroke="#314962"/>
+  <g clip-path="url(#he-frame)">
+    <rect x="0" y="0" width="880" height="400" fill="url(#he-dots)" mask="url(#he-dotmask)"/>
+    <circle cx="150" cy="292" r="190" fill="url(#he-glow-mint)"/>
+    <circle cx="690" cy="286" r="250" fill="url(#he-glow-cyan)"/>
+  </g>
+
+  <!-- brand row -->
+  <text x="40" y="62" font-family="ui-monospace, SFMono-Regular, 'DejaVu Sans Mono', Consolas, monospace" font-size="40" font-weight="700" fill="#f1f7ff" letter-spacing="-.5">agent<tspan fill="#60edcd">-</tspan>eyes</text>
+  <g fill="#80baff" opacity=".78">
+    <circle cx="734" cy="48" r="4" fill="#60edcd"/>
+    <circle cx="750" cy="48" r="4" fill="#66e3cf" opacity=".9"/>
+    <circle cx="766" cy="48" r="4" fill="#6cd8d0" opacity=".82"/>
+    <circle cx="782" cy="48" r="4" fill="#70cdd2" opacity=".76"/>
+    <circle cx="798" cy="48" r="4" fill="#78c4d8" opacity=".76"/>
+    <circle cx="814" cy="48" r="4" fill="#80baff" opacity=".86"/>
+    <circle cx="830" cy="48" r="4" fill="#80baff"/>
+  </g>
+
+  <!-- public post URL, wrapped as a two-line link block -->
+  <g>
+    <rect x="40" y="82" width="800" height="108" rx="18" fill="url(#he-urlbg)" stroke="#2c435c" stroke-width="1.5"/>
+    <g clip-path="url(#he-urlclip)">
+      <rect class="he-sheen" x="-160" y="82" width="160" height="108" fill="url(#he-sheen)" opacity="0"/>
+    </g>
+    <circle cx="68" cy="136" r="14" fill="#60edcd" fill-opacity=".1" stroke="#60edcd" stroke-opacity=".32"/>
+    <circle cx="68" cy="136" r="4.8" fill="#60edcd"/>
+    <circle class="he-ping" cx="68" cy="136" r="10" fill="none" stroke="#60edcd" stroke-width="1.5" opacity="0"/>
+    <g transform="translate(802 136)">
+      <circle r="21" fill="#80baff" fill-opacity=".06" stroke="#80baff" stroke-opacity=".3" stroke-width="1.4"/>
+      <path d="M-12 0Q0 -10 12 0Q0 10 -12 0Z" fill="#0b1a2b" stroke="#e5f5ff" stroke-width="2"/>
+      <circle r="4.2" fill="#60edcd"/>
+      <circle r="1.9" fill="#0c1524"/>
+    </g>
+    <text x="96" y="130" font-family="ui-monospace, SFMono-Regular, 'DejaVu Sans Mono', Consolas, monospace" font-size="31" fill="#e5f5ff">x.com/trending_repos/status/</text>
+    <text x="96" y="168" font-family="ui-monospace, SFMono-Regular, 'DejaVu Sans Mono', Consolas, monospace" font-size="31" fill="#80baff">2137156988572197079</text>
+  </g>
+
+  <!-- flow: URL down to the eye, then eye across to the JSON card -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M150 190 V222" stroke="#3a7f88" stroke-opacity=".7" stroke-width="2.6"/>
+    <path class="he-flow" d="M150 190 V222" stroke="#c8fff4" stroke-width="2.6" stroke-dasharray="1 11"/>
+    <path d="M143 215 L150 223 L157 215" stroke="#60edcd" stroke-width="2.8"/>
+    <circle cx="150" cy="190" r="4.2" fill="#0b1a2b" stroke="#60edcd" stroke-width="2"/>
+    <path d="M270 292 H303" stroke="#3a7f88" stroke-opacity=".7" stroke-width="2.6"/>
+    <path class="he-flow" d="M270 292 H303" stroke="#c8fff4" stroke-width="2.6" stroke-dasharray="1 11"/>
+    <path d="M296 285 L304 292 L296 299" stroke="#60edcd" stroke-width="2.8"/>
+  </g>
+
+  <!-- the Agent Eyes scanner -->
+  <g transform="translate(150 292) scale(1.1)" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <circle r="47" fill="#60edcd" fill-opacity=".045" stroke="#60edcd" stroke-opacity=".15"/>
+    <path class="he-brackets" d="M-76 -56h-24v24m0 64v24h24M76 -56h24v24m0 64v24H76" stroke="#80baff" stroke-width="3.2" opacity=".92"/>
+    <path d="M-76 0Q0 -82 76 0Q0 82 -76 0Z" fill="#0b1a2b" stroke="#eef8ff" stroke-width="3.8"/>
+    <circle r="30" fill="url(#he-iris)"/>
+    <circle r="30" stroke="#0c1524" stroke-opacity=".22" stroke-width="1.5"/>
+    <g class="he-pupil">
+      <circle r="15" fill="#0c1524"/>
+      <circle cx="9" cy="-9" r="5.5" fill="#ffffff"/>
+    </g>
+    <g clip-path="url(#he-eyeclip)">
+      <g class="he-scan" opacity="0">
+        <rect x="-78" y="-8" width="156" height="16" fill="url(#he-scan)" opacity=".32"/>
+        <rect x="-78" y="-1.5" width="156" height="3" fill="url(#he-scan)"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- structured output card -->
+  <g>
+    <rect x="314" y="208" width="530" height="176" rx="20" fill="#060e18" opacity=".28"/>
+    <rect x="310" y="204" width="530" height="176" rx="20" fill="url(#he-cardbg)" stroke="#34506b" stroke-width="1.5"/>
+    <rect x="310" y="230" width="4" height="124" rx="2" fill="url(#he-accent)" opacity=".85"/>
+    <rect x="724" y="222" width="90" height="38" rx="19" fill="#60edcd" fill-opacity=".12" stroke="#60edcd" stroke-opacity=".58" stroke-width="1.5"/>
+    <text x="769" y="250" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'DejaVu Sans Mono', Consolas, monospace" font-size="29" font-weight="700" fill="#60edcd" letter-spacing=".4">JSON</text>
+    <text x="336" y="252" font-size="36" font-weight="700" fill="#f1f7ff">trending_repos</text>
+    <line x1="336" y1="270" x2="814" y2="270" stroke="#2f4a64" stroke-width="1"/>
+    <line x1="336" y1="270" x2="384" y2="270" stroke="#60edcd" stroke-opacity=".8" stroke-width="1.5"/>
+    <text x="336" y="312" font-size="31" fill="#e5f5ff">Trending repository of the day</text>
+    <text x="336" y="356" font-size="29" fill="#c1d8f4"><tspan font-weight="700" fill="#f1f7ff">307</tspan> likes <tspan fill="#8aa7c4">·</tspan> 5 replies <tspan fill="#8aa7c4">·</tspan> <tspan font-weight="700" fill="#f1f7ff">17.7K</tspan> views</text>
+  </g>
+</svg>
